@@ -1,11 +1,17 @@
 package com.ogorod.domain.usecase
 
 import com.ogorod.domain.model.CeilingElement
-import com.ogorod.domain.model.ElementType
+import com.ogorod.domain.model.CatalogElement
 
 interface AddCeilingElementUseCase {
     /**
-     * Добавляет элемент (например, 4 точечных светильника или 3 метра ниши под шторы).
+     * Принимает текущий список, выбранный элемент из каталога БД, количество или длину.
+     * Возвращает обновленный список доп. элементов комнаты.
      */
-    fun execute(currentElements: List<CeilingElement>, type: ElementType, quantity: Int, length: Float = 0f): List<CeilingElement>
+    fun execute(
+        currentElements: List<CeilingElement>,
+        catalogItem: CatalogElement,
+        quantity: Int,
+        length: Float = 0f
+    ): List<CeilingElement>
 }
