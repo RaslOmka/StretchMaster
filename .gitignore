@@ -1,0 +1,16 @@
+# Технический мусор Android Studio и Gradle
+.idea/
+.gradle/
+build/
+captures/
+
+# Временные файлы компиляции C++
+.externalNativeBuild/
+.cxx/
+
+# Локальные файлы конфигурации (пароли, пути к SDK)
+local.properties
+
+# Одиночные технические файлы системы и IDE
+*.iml
+.DS_Store
